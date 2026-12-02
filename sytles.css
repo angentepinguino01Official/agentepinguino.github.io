@@ -55,3 +55,10 @@ aside {
     width: 100px;
     height: auto;
 }
+footer {
+    width: 93%;
+    background-color: #eeee;
+    text-align: center;
+    color: #444;
+    padding: 20px;
+}
