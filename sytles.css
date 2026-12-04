@@ -5,7 +5,8 @@
     width: 1200px;
     margin: 0 auto;
     margin-top: 20px;
-    border: 1px solid #ccc;
+    box-shadow: 0px 0px 15px gray;
+    border-radius: 50px ;
 }
 header {
     width: 100%;
@@ -14,9 +15,13 @@ header {
     background-color: red;
     color: white;
     line-height: 90px;
+    text-shadow: 0px 3px 5px #000000;
+    border-radius: 50px ;
 }
 nav{
     background-color: #eeee;
+    box-shadow: 0px 0px 15px gray;
+    border-radius: 50px ;
 }
 nav ul li{
     display: inline-block;
@@ -26,8 +31,59 @@ nav ul li{
 nav ul li a {
     color: black;
 }
-nav ul li:hover{
-    background-color: red;
+#css:hover{
+    background-color: #2965f1;
+}
+#html:hover{
+    background-color: #f16529;
+}
+#py:hover{
+    background: linear-gradient(to right, #3975a5 50%, #ffd948 50%);
+}
+#rust:hover{
+    background-color: #e63516;
+}
+#js:hover{
+    background-color: #f7df1e;
+}
+#ag:hover{
+    background-color: #0c65c4;
+}
+#c:hover{
+    background-color: #6899d6;
+}
+#cmas:hover{
+    background-color: #00599c;
+}
+#csharp:hover {
+   background-color: #390091;
+}
+#hc:hover {
+    background-color: #d6af46;
+}
+#lua:hover {
+    background-color: #000080;
+}
+#ts:hover {
+    background-color: #3178c6;
+}
+#php:hover {
+    background-color: #777bb3;
+}
+#swift:hover {
+    background-color: #f05138;
+}
+#java:hover {
+    background-color: #0b6fb6;
+}
+#kotlin:hover{
+    background-color: #b91de7;
+}
+#java:hover a {
+    color: #e11f21;
+}
+#js:hover a {
+    color: black;
 }
 nav ul li:hover a {
     color: white;
@@ -41,7 +97,8 @@ aside {
     width: 49.5%;
     display: inline-block;
     vertical-align: top;
-    border: 1px solid #ccc
+    box-shadow: 0px 0px 15px gray;
+    border-radius: 8px ;
 }
 #AP01 {
     width: 100px;
@@ -61,4 +118,6 @@ footer {
     text-align: center;
     color: #444;
     padding: 20px;
+    box-shadow: 0px 0px 15px gray;
+    border-radius: 50px ;
 }
