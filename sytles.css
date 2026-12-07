@@ -1,7 +1,23 @@
+html {
+  --s: 100px; 
+  --c1: #ffffff;
+  --c2: #ed333b;
+  
+  --_g: var(--c1) 0 100%,#0000 102%;
+  background:
+    conic-gradient(#0000 75%,var(--_g)) calc(var(--s)/4) calc(var(--s)/4),
+    radial-gradient(65% 65% at 50% -50%,var(--_g)),
+    radial-gradient(65% 65% at -50% 50%,var(--_g)),
+    radial-gradient(65% 65% at 50% 150%,var(--_g)),
+    radial-gradient(65% 65% at 150% 50%,var(--_g))
+    var(--c2);
+  background-size: var(--s) var(--s);
+}
 *{
     text-decoration: none;
 }
 #contenedor {
+    background-color: white;
     width: 1200px;
     margin: 0 auto;
     margin-top: 20px;
@@ -99,6 +115,7 @@ aside {
     vertical-align: top;
     box-shadow: 0px 0px 15px gray;
     border-radius: 8px ;
+    overflow-y: scroll;
 }
 #AP01 {
     width: 100px;
